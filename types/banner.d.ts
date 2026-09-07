@@ -18,7 +18,17 @@ export type UserscriptBanner = {
   connect?: string[]
 
   // execution
-  runAt?: "document-start" | "document-end" | "document-idle"
+
+  /**
+   * Defines the moment the script is injected.
+   * - "document-start": The script will be injected as fast as possible.
+   * - "document-body": The script will be injected if the body element exists.
+   * - "document-end": The script will be injected when or after the DOMContentLoaded event was dispatched.
+   * - "document-idle": The script will be injected after the DOMContentLoaded event was dispatched. This is the default value if no @run-at tag is given.
+   * - "context-menu": The script will be injected if it is clicked at the browser context menu.
+   */
+  runAt?: "document-start" | "document-body" | "document-end" | "document-idle" | "context-menu"
+
   noframes: boolean
 
   // maintenance
