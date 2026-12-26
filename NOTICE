@@ -1,2 +1,7 @@
 userscripts
 Copyright 2025+ Khinshan Khan
+
+scripts/github-issue-inspector
+Based on Issue Inspector (https://github.com/Xetera/issue-inspector)
+Copyright (c) 2018 Xetera
+Licensed under the MIT License
